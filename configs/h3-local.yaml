@@ -1,0 +1,5 @@
+video:
+  backend: cvm
+  model: MiniMax-H3
+  resolution: 960x544
+  timeout_seconds: 3600

@@ -1,0 +1,34 @@
+llm:
+  base_url: ""
+  model: ""
+  protocol: chat_completions
+
+video:
+  backend: minimax
+  model: MiniMax-H3
+  resolution: 768P
+
+judge:
+  base_url: ""
+  model: ""
+  protocol: chat_completions
+  max_output_tokens: 16384
+
+improver:
+  base_url: ""
+  model: ""
+  protocol: chat_completions
+
+improver_limits:
+  max_requests: 400
+  minutes: 240
+
+evolution:
+  rounds: 7
+  development_size: 8
+  baseline_repeats: 2
+  development_repeats: 2
+  video_experiments: 24
+  scene_experiments: 16
+  workers: 2
+  seed: reelvolve

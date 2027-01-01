@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="23" viewBox="0 0 125 23" role="img" aria-label="Project Page">
+  <title>Project Page</title>
+  <clipPath id="pill"><rect width="125" height="23" rx="4"/></clipPath>
+  <g clip-path="url(#pill)">
+    <path fill="#343e4b" d="M0 0h125v23H0z"/>
+    <path fill="#6746b8" d="M79 0h46v23H79z"/>
+  </g>
+  <g transform="translate(8 4.5) scale(.58333)" stroke="white" color="white" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.1" ry="9"/><path d="M3 12h18"/></g>
+  <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="12" fill="white" text-anchor="middle">
+    <text x="49.0" y="16">Project</text>
+    <text x="102.0" y="16">Page</text>
+  </g>
+</svg>

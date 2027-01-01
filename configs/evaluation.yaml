@@ -1,0 +1,6 @@
+judge:
+  base_url: ""
+  model: ""
+  protocol: chat_completions
+  max_output_tokens: 16384
+  timeout_seconds: 600

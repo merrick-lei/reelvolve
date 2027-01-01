@@ -1,0 +1,255 @@
+{
+  "task_id": "001",
+  "summary": "两镜头冰雪救援片：高位横移拍缆车进站、两名队员抬担架出站；硬切后低机位倒退跟拍滑降，再弧移，最后两人在黄旗旁急刹",
+  "shot_plan": [
+    {
+      "shot": 1,
+      "label": "缆车进站，两人抬担架出站",
+      "approx_start_s": 0,
+      "approx_end_s": 7.5
+    },
+    {
+      "shot": 2,
+      "label": "雪坡倒退跟拍，旗杆旁急刹",
+      "approx_start_s": 7.5,
+      "approx_end_s": 15
+    }
+  ],
+  "references": [
+    {
+      "index": 1,
+      "role": "character",
+      "entity": "红服救援领队",
+      "key_features": [
+        "黑色滑雪头盔",
+        "橙色反光雪镜",
+        "亮红色滑雪救援服",
+        "左上臂白色十字臂章",
+        "黑色雪裤"
+      ],
+      "must_appear": true,
+      "source_spans": [
+        "<Subject 1> 是 <Picture 1> 中的红服救援领队"
+      ],
+      "note": ""
+    },
+    {
+      "index": 2,
+      "role": "character",
+      "entity": "救援副手与担架",
+      "key_features": [
+        "蓝色雪镜",
+        "红黑拼色救援服",
+        "橘红色船形救援担架",
+        "黑色绑带固定灰色保温毯"
+      ],
+      "must_appear": true,
+      "source_spans": [
+        "<Subject 2> 是 <Picture 2> 中的救援副手与担架"
+      ],
+      "note": "图中同时包含副手和他的随身道具担架，两者的外观都要核查。"
+    },
+    {
+      "index": 3,
+      "role": "scene",
+      "entity": "雪山缆车站与雪坡",
+      "key_features": [
+        "红色箱式缆车",
+        "宽阔白雪滑道",
+        "黄色三角旗杆",
+        "晴朗蓝天雪山"
+      ],
+      "must_appear": true,
+      "source_spans": [
+        "<Subject 3> 是 <Picture 3> 中的雪山缆车站与雪坡",
+        "环境按 <Picture 3> 与文字生成"
+      ],
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "c1",
+      "priority": "core",
+      "category": "camera_motion",
+      "text": "镜头1 镜头缓慢平稳地向右横移",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "缓慢平稳地向右横移并轻微下压"
+      ]
+    },
+    {
+      "id": "c2",
+      "priority": "core",
+      "category": "action",
+      "text": "镜头1 两人抬着橘红担架滑出缆车门，沿站台朝画面右侧出口滑去",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "两人抬着橘红担架离地约半米，踩雪板蹬地滑出车门",
+        "沿站台向画面右侧出口冲出"
+      ]
+    },
+    {
+      "id": "c3",
+      "priority": "core",
+      "category": "camera_motion",
+      "text": "镜头2 相机在两人正前方，随人物一起向坡下倒退跟拍",
+      "scope": "镜头2",
+      "visual": true,
+      "source_spans": [
+        "相机位于两人正前方约4米、离雪面约0.6米",
+        "与人物同速向坡下倒退，人物全身始终入画"
+      ]
+    },
+    {
+      "id": "c4",
+      "priority": "core",
+      "category": "camera_motion",
+      "text": "镜头2后段 相机平滑地小幅弧移，转到人物的四分之三侧前方",
+      "scope": "镜头2后段",
+      "visual": true,
+      "source_spans": [
+        "相机边向坡下倒退边平滑向画面左前方小幅弧移",
+        "转向四分之三侧前低机位"
+      ]
+    },
+    {
+      "id": "c5",
+      "priority": "core",
+      "category": "action",
+      "text": "镜头2结尾 两人把雪板横转急刹，铲起朝镜头扑来的雪浪",
+      "scope": "镜头2结尾",
+      "visual": true,
+      "source_spans": [
+        "同时将双板横转90度急刹，雪板侧刃铲起扇形雪浪朝镜头扑来"
+      ]
+    },
+    {
+      "id": "s1",
+      "priority": "standard",
+      "category": "shot_structure",
+      "text": "全片由2个镜头组成，中间只有一次硬切",
+      "scope": "全片",
+      "visual": true,
+      "source_spans": [
+        "全片只有两个镜头，仅在7.5秒处硬切一次"
+      ]
+    },
+    {
+      "id": "s2",
+      "priority": "standard",
+      "category": "framing",
+      "text": "镜头1 从站台左上方高处斜向俯拍",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "斜俯拍，相机位于站台左上方约6米高处"
+      ]
+    },
+    {
+      "id": "s3",
+      "priority": "standard",
+      "category": "camera_motion",
+      "text": "镜头1 镜头在横移的同时轻微下压",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "缓慢平稳地向右横移并轻微下压"
+      ]
+    },
+    {
+      "id": "s4",
+      "priority": "standard",
+      "category": "action",
+      "text": "镜头1开头 红色缆车从画面左侧沿钢缆滑入站台",
+      "scope": "镜头1开头",
+      "visual": true,
+      "source_spans": [
+        "红色缆车从画面左侧沿钢缆匀速滑入站台"
+      ]
+    },
+    {
+      "id": "s5",
+      "priority": "standard",
+      "category": "state_change",
+      "text": "镜头1 缆车停下后车门向两侧滑开，露出车内两名队员",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "面向镜头一侧的双开车门向两侧滑开，露出车内两名队员"
+      ]
+    },
+    {
+      "id": "s6",
+      "priority": "standard",
+      "category": "subject_binding",
+      "text": "镜头1 领队（图1）在前抓担架前端，副手（图2）在后抓担架后端",
+      "scope": "镜头1",
+      "visual": true,
+      "source_spans": [
+        "<Subject 1> 在前、双手抓担架前端把手",
+        "<Subject 2> 在后、双手抓后端把手"
+      ]
+    },
+    {
+      "id": "s7",
+      "priority": "standard",
+      "category": "subject_binding",
+      "text": "镜头2 领队（图1）在前领滑，副手（图2）在后握住担架后端，担架贴着雪面滑行",
+      "scope": "镜头2",
+      "visual": true,
+      "source_spans": [
+        "<Subject 1> 在前方领滑开路",
+        "双手握担架后端把手，担架在其身前贴雪滑行"
+      ]
+    },
+    {
+      "id": "s8",
+      "priority": "standard",
+      "category": "framing",
+      "text": "镜头2 低机位贴近雪面，朝坡上方仰拍",
+      "scope": "镜头2",
+      "visual": true,
+      "source_spans": [
+        "离雪面约0.6米，24毫米广角，朝坡上方仰视"
+      ]
+    },
+    {
+      "id": "s9",
+      "priority": "standard",
+      "category": "framing",
+      "text": "镜头2后段 黄色三角旗杆从画面右侧入画，并停留在画面右侧",
+      "scope": "镜头2后段",
+      "visual": true,
+      "source_spans": [
+        "黄色三角旗杆随之从画面右侧前景边线平稳入画并定位于画面右侧"
+      ]
+    },
+    {
+      "id": "s10",
+      "priority": "standard",
+      "category": "subject_binding",
+      "text": "镜头2结尾 领队在画面左侧，副手携担架在画面中右，两人停在右侧黄色三角旗杆旁",
+      "scope": "镜头2结尾",
+      "visual": true,
+      "source_spans": [
+        "<Subject 1> 在画面左侧、<Subject 2> 携担架在画面中右",
+        "与右侧的黄色三角旗杆清晰同框"
+      ]
+    },
+    {
+      "id": "s11",
+      "priority": "standard",
+      "category": "text_watermark",
+      "text": "全片画面中没有字幕、文字或水印",
+      "scope": "全片",
+      "visual": true,
+      "source_spans": [
+        "无字幕、无文字、无水印"
+      ]
+    }
+  ],
+  "notes": []
+}

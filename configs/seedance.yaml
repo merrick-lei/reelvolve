@@ -1,0 +1,7 @@
+video:
+  backend: seedance
+  model: doubao-seedance-2-5-260628
+  resolution: 720p
+  generate_audio: true
+  poll_interval_seconds: 10
+  timeout_seconds: 3600

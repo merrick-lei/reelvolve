@@ -1,0 +1,8 @@
+video:
+  backend: minimax
+  minimax_region: cn
+  model: MiniMax-H3
+  resolution: 768P
+  generate_audio: true
+  poll_interval_seconds: 10
+  timeout_seconds: 3600

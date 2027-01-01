@@ -1,0 +1,6 @@
+video:
+  backend: http
+  endpoint: ""
+  model: MiniMax-H3
+  resolution: 720p
+  timeout_seconds: 3600

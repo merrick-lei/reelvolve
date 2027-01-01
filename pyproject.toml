@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reelvolve"
+version = "0.2.0"
+description = "Generate and evaluate videos, then evolve reusable scene and request programs."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "httpx>=0.28,<1",
+    "imageio-ffmpeg>=0.6,<1",
+    "openhands-sdk==1.58.2",
+    "openhands-tools==1.58.2",
+    "pillow>=11",
+    "playwright==1.62.0",
+    "pydantic>=2.10,<3",
+    "PyYAML>=6.0",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+server = ["starlette>=0.47", "uvicorn>=0.34", "python-multipart>=0.0.20"]
+test = ["pytest>=8", "starlette>=0.47", "python-multipart>=0.0.20"]
+
+[project.scripts]
+reelvolve = "reelvolve.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reelvolve*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"reelvolve.inference" = ["assets/*"]
+"reelvolve.evaluation" = ["prompts/*.md"]
+"reelvolve.evolution" = ["spec.md", "interface.md"]
+
+[tool.setuptools.data-files]
+"share/reelvolve/improvers/m" = ["improvers/m/policy.py", "improvers/m/instruction.md"]
+"share/reelvolve/programs/f0/f_code" = ["programs/f0/f_code/policy.py", "programs/f0/f_code/instruction.md"]
+"share/reelvolve/programs/f0/f_video" = ["programs/f0/f_video/policy.py", "programs/f0/f_video/instruction.md"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

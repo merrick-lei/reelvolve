@@ -1,0 +1,24 @@
+llm:
+  base_url: ""
+  model: ""
+  protocol: chat_completions
+  max_output_tokens: 16384
+  context_limit: 96000
+  timeout_seconds: 600
+
+video:
+  backend: minimax
+  minimax_region: cn
+  model: MiniMax-H3
+  resolution: 768P
+  generate_audio: true
+  poll_interval_seconds: 10
+  timeout_seconds: 3600
+
+scene_limits:
+  max_requests: 200
+  minutes: 90
+
+plan_limits:
+  max_requests: 32
+  minutes: 15
